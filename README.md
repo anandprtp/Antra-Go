@@ -2,9 +2,9 @@
   <img src="assets/banner.svg" width="100%" alt="Antra-GO">
 </p>
 
-<p align="center">
-  A lossless music player for the people who support <a href="https://github.com/anandprtp/Antra">Antra</a>.
-</p>
+<h3 align="center">
+  A lossless music player for the supporters of <a href="https://github.com/anandprtp/Antra">Antra</a>, the free music library builder
+</h3>
 
 <p align="center">
   <a href="https://www.patreon.com/cw/AntraVerse"><img src="assets/support.svg" height="48" alt="Become a supporter on Patreon"></a>
