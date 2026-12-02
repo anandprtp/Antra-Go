@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.patreon.com/cw/AntraVerse"><img src="https://img.shields.io/badge/Become_a_supporter_on_Patreon-37E2C2?style=for-the-badge&logo=patreon&logoColor=000000&labelColor=37E2C2&color=37E2C2" alt="Become a supporter on Patreon" height="40"></a>
+  <a href="https://www.patreon.com/cw/AntraVerse"><img src="assets/support.svg" height="52" alt="Become a supporter on Patreon"></a>
 </p>
 
 <br>
@@ -80,7 +80,7 @@ deliver.
 The same check runs over your whole library, or any folder you point it at.
 
 <p align="center">
-  <img src="assets/proof.jpg" width="72%" alt="The lossless proof sheet: the song's spectrogram, its bit depth and sample rate, how high the sound reaches, and the signal path.">
+  <img src="assets/proof.jpg" width="60%" alt="The lossless proof sheet: the song's spectrogram, its bit depth and sample rate, how high the sound reaches, and the signal path.">
 </p>
 
 ## Lyrics
@@ -100,7 +100,7 @@ and any song can show a translation. Lyrics are saved inside every song you keep
 ## Get Antra-GO
 
 <p>
-  <a href="https://www.patreon.com/cw/AntraVerse"><img src="https://img.shields.io/badge/Support_Antra_on_Patreon-37E2C2?style=for-the-badge&logo=patreon&logoColor=000000&labelColor=37E2C2&color=37E2C2" alt="Support Antra on Patreon" height="36"></a>
+  <a href="https://www.patreon.com/cw/AntraVerse"><img src="assets/support.svg" height="44" alt="Become a supporter on Patreon"></a>
 </p>
 
 1. Become a supporter of Antra on [Patreon](https://www.patreon.com/cw/AntraVerse).
