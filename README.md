@@ -121,7 +121,7 @@ are files on your disk, and they stay yours.
 
 ## Requirements
 
-| System | |
+| System | What runs |
 |---|---|
 | Windows 10 and 11 | 64-bit. One file, nothing to install; an installer is offered too. |
 | macOS | Apple silicon and Intel, one universal app. |
