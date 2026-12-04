@@ -23,9 +23,9 @@ When a song is worth keeping, press **Keep**. It lands in your music folder as a
 cover, the lyrics and ReplayGain inside. It plays in any player, and it stays yours.
 
 <p align="center">
-  <a href="assets/antra-go.mp4"><img src="assets/promo.jpg" width="100%" alt="Watch Antra-GO in 22 seconds: play a song, check that it is lossless, keep it."></a>
+  <a href="https://go.anandserver.cfd/go/v1/get?media=promo.mp4"><img src="assets/promo.jpg" width="100%" alt="Watch Antra-GO in 22 seconds: play a song, check that it is lossless, keep it."></a>
   <br>
-  <sub><a href="assets/antra-go.mp4">Watch it in 22 seconds</a> (silent)</sub>
+  <sub><a href="https://go.anandserver.cfd/go/v1/get?media=promo.mp4">Watch it in 22 seconds</a> (silent)</sub>
 </p>
 
 <table>
