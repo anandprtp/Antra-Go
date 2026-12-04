@@ -22,6 +22,12 @@ Search, or paste a link from any of them or from Spotify, press play, and the so
 When a song is worth keeping, press **Keep**. It lands in your music folder as a properly tagged file, with the
 cover, the lyrics and ReplayGain inside. It plays in any player, and it stays yours.
 
+<p align="center">
+  <a href="assets/antra-go.mp4"><img src="assets/promo.jpg" width="100%" alt="Watch Antra-GO in 22 seconds: play a song, check that it is lossless, keep it."></a>
+  <br>
+  <sub><a href="assets/antra-go.mp4">Watch it in 22 seconds</a> (silent)</sub>
+</p>
+
 <table>
   <tr>
     <td width="50%"><img src="assets/home.jpg" alt="Home: the country's top songs and top albums."></td>
